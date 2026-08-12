@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Modonix Portal</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0e0f11;--surface:#16181c;--surface2:#1e2026;--border:rgba(255,255,255,0.08);--border2:rgba(255,255,255,0.14);--text:#e8eaed;--text2:#8b8f9a;--text3:#555a66;--accent:#6366f1;--accent-bg:rgba(99,102,241,0.1);--green:#22c55e;--radius:8px;--radius-lg:14px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:var(--bg);color:var(--text);font-family:'IBM Plex Sans',sans-serif;line-height:1.5}
+body{min-height:100vh;padding:0 0 80px}
+.header{border-bottom:1px solid var(--border);padding:40px 24px 32px;text-align:center}
+.logo{font-family:'IBM Plex Mono',monospace;font-size:14px;font-weight:600;color:var(--text2);letter-spacing:.15em;text-transform:uppercase;margin-bottom:14px}
+.logo span{color:var(--accent)}
+h1{font-size:32px;font-weight:700;letter-spacing:-.02em;margin-bottom:10px}
+.subtitle{color:var(--text2);font-size:15px;max-width:520px;margin:0 auto}
+.container{max-width:1100px;margin:0 auto;padding:40px 24px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-lg);padding:26px;display:flex;flex-direction:column;gap:14px;transition:border-color .15s,transform .15s}
+.card:hover{border-color:var(--border2);transform:translateY(-2px)}
+.card-top{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.card-title{font-size:18px;font-weight:600;letter-spacing:-.01em}
+.card-tag{font-family:'IBM Plex Mono',monospace;font-size:10px;color:var(--text3);border:1px solid var(--border);padding:3px 8px;border-radius:4px;text-transform:uppercase;letter-spacing:.05em;white-space:nowrap}
+.card-desc{color:var(--text2);font-size:13px;line-height:1.6;flex:1}
+.card-cadence{font-family:'IBM Plex Mono',monospace;font-size:11px;color:var(--text3);display:flex;align-items:center;gap:6px}
+.dot{width:6px;height:6px;border-radius:50%;background:var(--green);flex-shrink:0}
+.btn-open{display:inline-flex;align-items:center;justify-content:center;gap:6px;background:var(--accent);color:#fff;text-decoration:none;padding:10px 16px;border-radius:var(--radius);font-size:13px;font-weight:600;font-family:'IBM Plex Mono',monospace;text-transform:uppercase;letter-spacing:.04em;transition:background .15s}
+.btn-open:hover{background:#5558e8}
+.foot{text-align:center;color:var(--text3);font-size:12px;font-family:'IBM Plex Mono',monospace;margin-top:56px;padding:0 24px}
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div class="logo">Modonix<span>.</span> Portal</div>
+  <h1>Every tool, one front door</h1>
+  <p class="subtitle">Live e-commerce and ad performance tools, synced across every computer you work from.</p>
+</div>
+
+<div class="container">
+  <div class="grid">
+
+    <div class="card">
+      <div class="card-top">
+        <div class="card-title">ROAS Control</div>
+        <div class="card-tag">Weekly</div>
+      </div>
+      <div class="card-desc">4-week rolling decision layer for ad spend, marginal ROAS, and scale/hold/cut calls per campaign.</div>
+      <div class="card-cadence"><span class="dot"></span> Cloud synced</div>
+      <a class="btn-open" href="https://abuswa1982-lab.github.io/ROAS/" target="_blank" rel="noopener">Open →</a>
+    </div>
+
+    <div class="card">
+      <div class="card-top">
+        <div class="card-title">Weekly Business Tracker</div>
+        <div class="card-tag">Weekly</div>
+      </div>
+      <div class="card-desc">MER, new vs. repeat revenue, AOV, and the business-health decision layer behind the ad numbers.</div>
+      <div class="card-cadence"><span class="dot"></span> Cloud synced</div>
+      <a class="btn-open" href="https://abuswa1982-lab.github.io/Tracker/" target="_blank" rel="noopener">Open →</a>
+    </div>
+
+    <div class="card">
+      <div class="card-top">
+        <div class="card-title">Daily Google Metrics</div>
+        <div class="card-tag">Daily</div>
+      </div>
+      <div class="card-desc">CTR, impression share, CPC, CPA, and MER read straight from your Google Ads sheet, no data entry.</div>
+      <div class="card-cadence"><span class="dot"></span> Live from sheet</div>
+      <a class="btn-open" href="https://abuswa1982-lab.github.io/Daily-Google-Metrics/" target="_blank" rel="noopener">Open →</a>
+    </div>
+
+    <div class="card">
+      <div class="card-top">
+        <div class="card-title">Ad Spend Control</div>
+        <div class="card-tag">Weekly</div>
+      </div>
+      <div class="card-desc">Per-SKU margin vs. ad spend absorption. Flags exactly which products to cut, hold, or scale.</div>
+      <div class="card-cadence"><span class="dot"></span> Live from sheet + cloud synced</div>
+      <a class="btn-open" href="https://abuswa1982-lab.github.io/Ad-Spend-Control/" target="_blank" rel="noopener">Open →</a>
+    </div>
+
+    <div class="card">
+      <div class="card-top">
+        <div class="card-title">Campaign Intelligence Platform</div>
+        <div class="card-tag">Periodic Audit</div>
+      </div>
+      <div class="card-desc">Deep account-level audits: brand cannibalization, search term waste, tracking integrity, AI strategic brief.</div>
+      <div class="card-cadence"><span class="dot"></span> Cloud synced</div>
+      <a class="btn-open" href="https://abuswa1982-lab.github.io/Modonix-Campaign-audit-tool/" target="_blank" rel="noopener">Open →</a>
+    </div>
+
+  </div>
+
+  <div class="foot">Modonix · every tool opens in a new tab · data stays synced across computers</div>
+</div>
+
+</body>
+</html>
